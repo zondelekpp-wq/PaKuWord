@@ -23,7 +23,7 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [x] art – Art
 - [x] ast – Astronomy
 - [x] phy – Physics
-- [ ] bio – Biology
+- [x] bio – Biology
 - [ ] chem – Chemistry
 - [ ] mus – Music
 - [ ] phi – Philosophy
@@ -58,8 +58,8 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [ ] logic – Logic & critical thinking
 
 ## Status
-- Words: en 450, pl 450 (med 42, law 42, gen 42, psy 42, biz 36, his 36, mat 36, arc 36, cook 36, art 36, ast 36, phy 30)
-- Figure biographies: 24 / 50 (en, pl)
+- Words: en 510, pl 510 (med 42, law 42, gen 42, psy 42, biz 42, his 42, mat 42, arc 42, cook 36, art 36, ast 36, phy 36, bio 30)
+- Figure biographies: 26 / 50 (en, pl)
 - Other languages (de, es, fr, zh, uk, lv): interface ready, words fall back to English – planned later.
 
 ## Log
@@ -71,3 +71,4 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - 2026-11-26 – new domain Art (art, 30 words); +6 each to med, law, gen, psy, biz; 60 words en + 60 pl; biographies 19–20 (Isaac Newton, Carl Linnaeus).
 - 2026-11-27 – new domain Astronomy (ast, 30 words); +6 each to his, mat, arc, cook, art; 60 words en + 60 pl; biographies 21–22 (Antoine Lavoisier, Wolfgang Amadeus Mozart).
 - 2026-11-28 – new domain Physics (phy, 30 words); +6 each to ast, med, law, gen, psy; 60 words en + 60 pl; biographies 23–24 (Alexander von Humboldt, Jane Austen).
+- 2026-11-29 – new domain Biology (bio, 30 words); +6 each to phy, biz, his, mat, arc; 60 words en + 60 pl; biographies 25–26 (Mary Anning, Charles Darwin).

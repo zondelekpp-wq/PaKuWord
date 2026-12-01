@@ -17,15 +17,15 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 
 ## Domain queue
 - [x] his – History
-- [ ] mat – Mathematics
-- [ ] arc – Archaeology
-- [ ] cook – Cooking
-- [ ] art – Art
-- [ ] ast – Astronomy
-- [ ] phy – Physics
-- [ ] bio – Biology
-- [ ] chem – Chemistry
-- [ ] mus – Music
+- [x] mat – Mathematics
+- [x] arc – Archaeology
+- [x] cook – Cooking
+- [x] art – Art
+- [x] ast – Astronomy
+- [x] phy – Physics
+- [x] bio – Biology
+- [x] chem – Chemistry
+- [x] mus – Music
 - [ ] phi – Philosophy
 - [ ] geo – Geography
 - [ ] it – Computing & IT
@@ -58,10 +58,20 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [ ] logic – Logic & critical thinking
 
 ## Status
-- Words: en 90, pl 90 (med 12, law 12, gen 12, psy 12, biz 12, his 30)
-- Figure biographies: 12 / 50 (en, pl)
+- Words: en 630, pl 630 (med 48, law 48, gen 42, psy 42, biz 42, his 42, mat 42, arc 42, cook 42, art 42, ast 42, phy 42, bio 42, chem 42, mus 30)
+- Figure biographies: 30 / 50 (en, pl)
 - Other languages (de, es, fr, zh, uk, lv): interface ready, words fall back to English – planned later.
 
 ## Log
 - 2026-11-21 – v1: 5 domains, 30 words en + 30 pl, biographies 1–10, reading aloud, monthly updates. Released as 2026.11.21.
 - 2026-11-22 – new domain History (his, 30 words); +6 each to med, law, gen, psy, biz; 60 words en + 60 pl; biographies 11–12 (Gutenberg, Leonardo da Vinci).
+- 2026-11-23 – new domain Mathematics (mat, 30 words); +6 each to med, law, gen, psy, biz; 60 words en + 60 pl; biographies 13–14 (Albrecht Dürer, Nicolaus Copernicus).
+- 2026-11-24 – new domain Archaeology (arc, 30 words); +6 each to med, law, gen, psy, biz; 60 words en + 60 pl; biographies 15–16 (Miguel de Cervantes, Galileo Galilei).
+- 2026-11-25 – new domain Cooking (cook, 30 words); +6 each to med, law, gen, psy, biz; 60 words en + 60 pl; biographies 17–18 (William Shakespeare, Rembrandt).
+- 2026-11-26 – new domain Art (art, 30 words); +6 each to med, law, gen, psy, biz; 60 words en + 60 pl; biographies 19–20 (Isaac Newton, Carl Linnaeus).
+- 2026-11-27 – new domain Astronomy (ast, 30 words); +6 each to his, mat, arc, cook, art; 60 words en + 60 pl; biographies 21–22 (Antoine Lavoisier, Wolfgang Amadeus Mozart).
+- 2026-11-28 – new domain Physics (phy, 30 words); +6 each to ast, med, law, gen, psy; 60 words en + 60 pl; biographies 23–24 (Alexander von Humboldt, Jane Austen).
+- 2026-11-29 – new domain Biology (bio, 30 words); +6 each to phy, biz, his, mat, arc; 60 words en + 60 pl; biographies 25–26 (Mary Anning, Charles Darwin).
+- 2026-11-30 – new domain Chemistry (chem, 30 words); +6 each to bio, cook, art, ast, phy; 60 words en + 60 pl; biographies 27–28 (Frédéric Chopin, Taras Shevchenko).
+- 2026-12-01 – new domain Music (mus, 30 words); +12 to chem, +6 each to bio, med, law; 60 words en + 60 pl; biographies 29–30 (Ada Lovelace, Florence Nightingale).
+- 2026-12-01 – release 2026.12.01 on main: 10 new domains (his, mat, arc, cook, art, ast, phy, bio, chem, mus), +600 words en + 600 pl since 2026.11.21, biographies 11–30; What's new in 8 languages; PaKuWord.zip rebuilt.

@@ -2,5 +2,14 @@
 (typeof window!=='undefined'?window:self).PW_FILES = [
  "figtext-en.js","figtext-pl.js",
  "content-en.js","content-pl.js",
- "pack-2026-11-22-en.js","pack-2026-11-22-pl.js"
+ "pack-2026-11-22-en.js","pack-2026-11-22-pl.js",
+ "pack-2026-11-23-en.js","pack-2026-11-23-pl.js",
+ "pack-2026-11-24-en.js","pack-2026-11-24-pl.js",
+ "pack-2026-11-25-en.js","pack-2026-11-25-pl.js",
+ "pack-2026-11-26-en.js","pack-2026-11-26-pl.js",
+ "pack-2026-11-27-en.js","pack-2026-11-27-pl.js",
+ "pack-2026-11-28-en.js","pack-2026-11-28-pl.js",
+ "pack-2026-11-29-en.js","pack-2026-11-29-pl.js",
+ "pack-2026-11-30-en.js","pack-2026-11-30-pl.js",
+ "pack-2026-12-01-en.js","pack-2026-12-01-pl.js"
 ];

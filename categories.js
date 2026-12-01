@@ -6,5 +6,14 @@ window.PW_CATS = {
  gen:{icon:"chat",n:{en:"Everyday language",pl:"Język ogólny",de:"Alltagssprache",es:"Lengua cotidiana",fr:"Langue courante",zh:"日常用语",uk:"Повсякденна мова",lv:"Ikdienas valoda"}},
  psy:{icon:"brain",n:{en:"Psychology",pl:"Psychologia",de:"Psychologie",es:"Psicología",fr:"Psychologie",zh:"心理学",uk:"Психологія",lv:"Psiholoģija"}},
  biz:{icon:"chart",n:{en:"Business",pl:"Biznes",de:"Wirtschaft",es:"Negocios",fr:"Affaires",zh:"商业",uk:"Бізнес",lv:"Bizness"}},
- his:{icon:"scroll",n:{en:"History",pl:"Historia",de:"Geschichte",es:"Historia",fr:"Histoire",zh:"历史",uk:"Історія",lv:"Vēsture"}}
+ his:{icon:"scroll",n:{en:"History",pl:"Historia",de:"Geschichte",es:"Historia",fr:"Histoire",zh:"历史",uk:"Історія",lv:"Vēsture"}},
+ mat:{icon:"sigma",n:{en:"Mathematics",pl:"Matematyka",de:"Mathematik",es:"Matemáticas",fr:"Mathématiques",zh:"数学",uk:"Математика",lv:"Matemātika"}},
+ arc:{icon:"pyramid",n:{en:"Archaeology",pl:"Archeologia",de:"Archäologie",es:"Arqueología",fr:"Archéologie",zh:"考古学",uk:"Археологія",lv:"Arheoloģija"}},
+ cook:{icon:"pot",n:{en:"Cooking",pl:"Kuchnia i gotowanie",de:"Kochen",es:"Cocina",fr:"Cuisine",zh:"烹饪",uk:"Кулінарія",lv:"Kulinārija"}},
+ art:{icon:"brush",n:{en:"Art",pl:"Sztuka",de:"Kunst",es:"Arte",fr:"Art",zh:"艺术",uk:"Мистецтво",lv:"Māksla"}},
+ ast:{icon:"telescope",n:{en:"Astronomy",pl:"Astronomia",de:"Astronomie",es:"Astronomía",fr:"Astronomie",zh:"天文学",uk:"Астрономія",lv:"Astronomija"}},
+ phy:{icon:"atom",n:{en:"Physics",pl:"Fizyka",de:"Physik",es:"Física",fr:"Physique",zh:"物理学",uk:"Фізика",lv:"Fizika"}},
+ bio:{icon:"microscope",n:{en:"Biology",pl:"Biologia",de:"Biologie",es:"Biología",fr:"Biologie",zh:"生物学",uk:"Біологія",lv:"Bioloģija"}},
+ chem:{icon:"flask",n:{en:"Chemistry",pl:"Chemia",de:"Chemie",es:"Química",fr:"Chimie",zh:"化学",uk:"Хімія",lv:"Ķīmija"}},
+ mus:{icon:"note",n:{en:"Music",pl:"Muzyka",de:"Musik",es:"Música",fr:"Musique",zh:"音乐",uk:"Музика",lv:"Mūzika"}}
 };

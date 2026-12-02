@@ -15,5 +15,6 @@ window.PW_CATS = {
  phy:{icon:"atom",n:{en:"Physics",pl:"Fizyka",de:"Physik",es:"Física",fr:"Physique",zh:"物理学",uk:"Фізика",lv:"Fizika"}},
  bio:{icon:"microscope",n:{en:"Biology",pl:"Biologia",de:"Biologie",es:"Biología",fr:"Biologie",zh:"生物学",uk:"Біологія",lv:"Bioloģija"}},
  chem:{icon:"flask",n:{en:"Chemistry",pl:"Chemia",de:"Chemie",es:"Química",fr:"Chimie",zh:"化学",uk:"Хімія",lv:"Ķīmija"}},
- mus:{icon:"note",n:{en:"Music",pl:"Muzyka",de:"Musik",es:"Música",fr:"Musique",zh:"音乐",uk:"Музика",lv:"Mūzika"}}
+ mus:{icon:"note",n:{en:"Music",pl:"Muzyka",de:"Musik",es:"Música",fr:"Musique",zh:"音乐",uk:"Музика",lv:"Mūzika"}},
+ phi:{icon:"lamp",n:{en:"Philosophy",pl:"Filozofia",de:"Philosophie",es:"Filosofía",fr:"Philosophie",zh:"哲学",uk:"Філософія",lv:"Filozofija"}}
 };

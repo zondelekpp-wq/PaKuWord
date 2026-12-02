@@ -26,7 +26,7 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [x] bio – Biology
 - [x] chem – Chemistry
 - [x] mus – Music
-- [ ] phi – Philosophy
+- [x] phi – Philosophy
 - [ ] geo – Geography
 - [ ] it – Computing & IT
 - [ ] fin – Personal finance
@@ -58,8 +58,8 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [ ] logic – Logic & critical thinking
 
 ## Status
-- Words: en 630, pl 630 (med 48, law 48, gen 42, psy 42, biz 42, his 42, mat 42, arc 42, cook 42, art 42, ast 42, phy 42, bio 42, chem 42, mus 30)
-- Figure biographies: 30 / 50 (en, pl)
+- Words: en 690, pl 690 (med 48, law 48, gen 48, psy 48, biz 48, his 42, mat 42, arc 42, cook 42, art 42, ast 42, phy 42, bio 42, chem 42, mus 42, phi 30)
+- Figure biographies: 32 / 50 (en, pl)
 - Other languages (de, es, fr, zh, uk, lv): interface ready, words fall back to English – planned later.
 
 ## Log
@@ -75,3 +75,4 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - 2026-11-30 – new domain Chemistry (chem, 30 words); +6 each to bio, cook, art, ast, phy; 60 words en + 60 pl; biographies 27–28 (Frédéric Chopin, Taras Shevchenko).
 - 2026-12-01 – new domain Music (mus, 30 words); +12 to chem, +6 each to bio, med, law; 60 words en + 60 pl; biographies 29–30 (Ada Lovelace, Florence Nightingale).
 - 2026-12-01 – release 2026.12.01 on main: 10 new domains (his, mat, arc, cook, art, ast, phy, bio, chem, mus), +600 words en + 600 pl since 2026.11.21, biographies 11–30; What's new in 8 languages; PaKuWord.zip rebuilt.
+- 2026-12-02 – new domain Philosophy (phi, 30 words); +12 to mus, +6 each to gen, psy, biz; 60 words en + 60 pl; biographies 31–32 (Gregor Mendel, Louis Pasteur).

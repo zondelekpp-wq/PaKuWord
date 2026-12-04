@@ -13,5 +13,6 @@
  "pack-2026-11-30-en.js","pack-2026-11-30-pl.js",
  "pack-2026-12-01-en.js","pack-2026-12-01-pl.js",
  "pack-2026-12-02-en.js","pack-2026-12-02-pl.js",
- "pack-2026-12-03-en.js","pack-2026-12-03-pl.js"
+ "pack-2026-12-03-en.js","pack-2026-12-03-pl.js",
+ "pack-2026-12-04-en.js","pack-2026-12-04-pl.js"
 ];

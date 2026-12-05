@@ -31,7 +31,7 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [x] phi – Philosophy
 - [x] geo – Geography
 - [x] it – Computing & IT
-- [ ] fin – Personal finance
+- [x] fin – Personal finance
 - [ ] eco – Ecology & climate
 - [ ] lit – Literature
 - [ ] archi – Architecture
@@ -60,8 +60,8 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [ ] logic – Logic & critical thinking
 
 ## Status
-- Words: en 810, pl 810 (med 48, law 48, gen 48, psy 48, biz 48, his 48, mat 48, arc 48, cook 48, art 48, ast 48, phy 42, bio 42, chem 42, mus 42, phi 42, geo 42, it 30)
-- Figure biographies: 36 / 50 (en, pl)
+- Words: en 870, pl 870 (med 48, law 48, gen 48, psy 48, biz 48, his 48, mat 48, arc 48, cook 48, art 48, ast 48, phy 48, bio 48, chem 48, mus 42, phi 42, geo 42, it 42, fin 30)
+- Figure biographies: 38 / 50 (en, pl)
 - Other languages (de, es, fr, zh, uk, lv): interface ready, words fall back to English – planned later.
 
 ## Log
@@ -80,3 +80,4 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - 2026-12-02 – new domain Philosophy (phi, 30 words); +12 to mus, +6 each to gen, psy, biz; 60 words en + 60 pl; biographies 31–32 (Gregor Mendel, Louis Pasteur).
 - 2026-12-03 – new domain Geography (geo, 30 words); +12 to phi, +6 each to his, mat, arc; 60 words en + 60 pl; biographies 33–34 (Dmitri Mendeleev, Krišjānis Barons).
 - 2026-12-04 – new domain Computing & IT (it, 30 words); +12 to geo, +6 each to cook, art, ast; 60 words en + 60 pl; biographies 35–36 (Auguste Escoffier, Vincent van Gogh).
+- 2026-12-05 – new domain Personal finance (fin, 30 words); +12 to it, +6 each to phy, bio, chem; 60 words en + 60 pl; biographies 37–38 (Sigmund Freud, Nikola Tesla).

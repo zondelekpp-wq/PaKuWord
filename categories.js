@@ -19,5 +19,6 @@ window.PW_CATS = {
  phi:{icon:"lamp",n:{en:"Philosophy",pl:"Filozofia",de:"Philosophie",es:"Filosofía",fr:"Philosophie",zh:"哲学",uk:"Філософія",lv:"Filozofija"}},
  geo:{icon:"globe",n:{en:"Geography",pl:"Geografia",de:"Geografie",es:"Geografía",fr:"Géographie",zh:"地理学",uk:"Географія",lv:"Ģeogrāfija"}},
  it:{svg:'<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/><path d="M10 8.5l-2 2 2 2M14 8.5l2 2-2 2"/>',n:{en:"Computing & IT",pl:"Informatyka",de:"Informatik",es:"Informática",fr:"Informatique",zh:"计算机与信息技术",uk:"Інформатика",lv:"Informātika"}},
- fin:{svg:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1.2"/><path d="M6 6l10-3 1.5 3"/>',n:{en:"Personal finance",pl:"Finanse osobiste",de:"Persönliche Finanzen",es:"Finanzas personales",fr:"Finances personnelles",zh:"个人理财",uk:"Особисті фінанси",lv:"Personīgās finanses"}}
+ fin:{svg:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1.2"/><path d="M6 6l10-3 1.5 3"/>',n:{en:"Personal finance",pl:"Finanse osobiste",de:"Persönliche Finanzen",es:"Finanzas personales",fr:"Finances personnelles",zh:"个人理财",uk:"Особисті фінанси",lv:"Personīgās finanses"}},
+ eco:{svg:'<path d="M5 19c0-8.5 6-14 15-14 0 9-6 15-14.5 15"/><path d="M4 20l9-9"/><path d="M9 15.5h4M12 12.5V9"/>',n:{en:"Ecology & climate",pl:"Ekologia i klimat",de:"Ökologie und Klima",es:"Ecología y clima",fr:"Écologie et climat",zh:"生态与气候",uk:"Екологія та клімат",lv:"Ekoloģija un klimats"}}
 };

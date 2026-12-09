@@ -35,7 +35,7 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [x] eco – Ecology & climate
 - [x] lit – Literature
 - [x] archi – Architecture
-- [ ] spo – Sport
+- [x] spo – Sport
 - [ ] ling – Linguistics
 - [ ] soc – Sociology
 - [ ] civ – Civics & government
@@ -60,8 +60,8 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [ ] logic – Logic & critical thinking
 
 ## Status
-- Words: en 1050, pl 1050 (med 54, law 54, gen 54, psy 48, biz 48, his 48, mat 48, arc 48, cook 48, art 48, ast 48, phy 48, bio 48, chem 48, mus 48, phi 48, geo 48, it 48, fin 48, eco 48, lit 42, archi 30)
-- Figure biographies: 44 / 50 (en, pl)
+- Words: en 1110, pl 1110 (med 54, law 54, gen 54, psy 54, biz 54, his 48, mat 48, arc 48, cook 48, art 48, ast 48, phy 48, bio 48, chem 48, mus 48, phi 48, geo 48, it 48, fin 48, eco 48, lit 48, archi 42, spo 30)
+- Figure biographies: 46 / 50 (en, pl)
 - Other languages (de, es, fr, zh, uk, lv): interface ready, words fall back to English – planned later.
 
 ## Log
@@ -84,3 +84,4 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - 2026-12-06 – new domain Ecology & climate (eco, 30 words); +12 to fin, +6 each to mus, phi, geo; 60 words en + 60 pl; biographies 39–40 (Rainis, Marie Skłodowska-Curie).
 - 2026-12-07 – new domain Literature (lit, 30 words); +12 to eco, +6 each to it, fin, med; 60 words en + 60 pl; biographies 41–42 (Maria Montessori, Lesya Ukrainka).
 - 2026-12-08 – new domain Architecture (archi, 30 words); +12 to lit, +6 each to eco, law, gen; 60 words en + 60 pl; biographies 43–44 (Howard Carter, Lise Meitner).
+- 2026-12-09 – new domain Sport (spo, 30 words); +12 to archi, +6 each to lit, psy, biz; 60 words en + 60 pl; biographies 45–46 (Albert Einstein, Alexander Fleming).

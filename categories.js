@@ -22,5 +22,6 @@ window.PW_CATS = {
  fin:{svg:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1.2"/><path d="M6 6l10-3 1.5 3"/>',n:{en:"Personal finance",pl:"Finanse osobiste",de:"Persönliche Finanzen",es:"Finanzas personales",fr:"Finances personnelles",zh:"个人理财",uk:"Особисті фінанси",lv:"Personīgās finanses"}},
  eco:{svg:'<path d="M5 19c0-8.5 6-14 15-14 0 9-6 15-14.5 15"/><path d="M4 20l9-9"/><path d="M9 15.5h4M12 12.5V9"/>',n:{en:"Ecology & climate",pl:"Ekologia i klimat",de:"Ökologie und Klima",es:"Ecología y clima",fr:"Écologie et climat",zh:"生态与气候",uk:"Екологія та клімат",lv:"Ekoloģija un klimats"}},
  lit:{icon:"book",n:{en:"Literature",pl:"Literatura",de:"Literatur",es:"Literatura",fr:"Littérature",zh:"文学",uk:"Література",lv:"Literatūra"}},
- archi:{svg:'<path d="M3 9l9-5 9 5z"/><path d="M6 11v7M10 11v7M14 11v7M18 11v7"/><path d="M4 20h16"/>',n:{en:"Architecture",pl:"Architektura",de:"Architektur",es:"Arquitectura",fr:"Architecture",zh:"建筑学",uk:"Архітектура",lv:"Arhitektūra"}}
+ archi:{svg:'<path d="M3 9l9-5 9 5z"/><path d="M6 11v7M10 11v7M14 11v7M18 11v7"/><path d="M4 20h16"/>',n:{en:"Architecture",pl:"Architektura",de:"Architektur",es:"Arquitectura",fr:"Architecture",zh:"建筑学",uk:"Архітектура",lv:"Arhitektūra"}},
+ spo:{svg:'<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 7V3M16 10l4-1.5M14.5 14.5l2.5 3.5M9.5 14.5L7 18M8 10L4 8.5"/>',n:{en:"Sport",pl:"Sport",de:"Sport",es:"Deporte",fr:"Sport",zh:"体育",uk:"Спорт",lv:"Sports"}}
 };

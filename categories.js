@@ -23,5 +23,6 @@ window.PW_CATS = {
  eco:{svg:'<path d="M5 19c0-8.5 6-14 15-14 0 9-6 15-14.5 15"/><path d="M4 20l9-9"/><path d="M9 15.5h4M12 12.5V9"/>',n:{en:"Ecology & climate",pl:"Ekologia i klimat",de:"Ökologie und Klima",es:"Ecología y clima",fr:"Écologie et climat",zh:"生态与气候",uk:"Екологія та клімат",lv:"Ekoloģija un klimats"}},
  lit:{icon:"book",n:{en:"Literature",pl:"Literatura",de:"Literatur",es:"Literatura",fr:"Littérature",zh:"文学",uk:"Література",lv:"Literatūra"}},
  archi:{svg:'<path d="M3 9l9-5 9 5z"/><path d="M6 11v7M10 11v7M14 11v7M18 11v7"/><path d="M4 20h16"/>',n:{en:"Architecture",pl:"Architektura",de:"Architektur",es:"Arquitectura",fr:"Architecture",zh:"建筑学",uk:"Архітектура",lv:"Arhitektūra"}},
- spo:{svg:'<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 7V3M16 10l4-1.5M14.5 14.5l2.5 3.5M9.5 14.5L7 18M8 10L4 8.5"/>',n:{en:"Sport",pl:"Sport",de:"Sport",es:"Deporte",fr:"Sport",zh:"体育",uk:"Спорт",lv:"Sports"}}
+ spo:{svg:'<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 7V3M16 10l4-1.5M14.5 14.5l2.5 3.5M9.5 14.5L7 18M8 10L4 8.5"/>',n:{en:"Sport",pl:"Sport",de:"Sport",es:"Deporte",fr:"Sport",zh:"体育",uk:"Спорт",lv:"Sports"}},
+ ling:{svg:'<path d="M4 4h16v11H10l-4 4v-4H4z"/><path d="M8 12l2-5 2 5M8.7 10.5h2.6"/><path d="M14.5 7v5h2.5"/>',n:{en:"Linguistics",pl:"Językoznawstwo",de:"Sprachwissenschaft",es:"Lingüística",fr:"Linguistique",zh:"语言学",uk:"Мовознавство",lv:"Valodniecība"}}
 };

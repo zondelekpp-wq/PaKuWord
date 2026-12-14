@@ -37,7 +37,7 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [x] archi – Architecture
 - [x] spo – Sport
 - [x] ling – Linguistics
-- [ ] soc – Sociology
+- [x] soc – Sociology
 - [ ] civ – Civics & government
 - [ ] econ – Economics
 - [ ] eng – Engineering
@@ -60,8 +60,8 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - [ ] logic – Logic & critical thinking
 
 ## Status
-- Words: en 1170, pl 1170 (med 54, law 54, gen 54, psy 54, biz 54, his 54, mat 48, arc 48, cook 48, art 48, ast 48, phy 48, bio 48, chem 48, mus 48, phi 48, geo 48, it 48, fin 48, eco 48, lit 48, archi 48, spo 48, ling 30)
-- Figure biographies: 48 / 50 (en, pl)
+- Words: en 1230, pl 1230 (med 54, law 54, gen 54, psy 54, biz 54, his 54, mat 54, arc 54, cook 48, art 48, ast 48, phy 48, bio 48, chem 48, mus 48, phi 48, geo 48, it 48, fin 48, eco 48, lit 48, archi 48, spo 48, ling 48, soc 30)
+- Figure biographies: 50 / 50 (en, pl) – complete; content sessions now run weekly
 - Other languages (de, es, fr, zh, uk, lv): interface ready, words fall back to English – planned later.
 
 ## Log
@@ -86,3 +86,4 @@ Merge `dev` into `main`, set `PW_VERSION` to the release date, write the newest 
 - 2026-12-08 – new domain Architecture (archi, 30 words); +12 to lit, +6 each to eco, law, gen; 60 words en + 60 pl; biographies 43–44 (Howard Carter, Lise Meitner).
 - 2026-12-09 – new domain Sport (spo, 30 words); +12 to archi, +6 each to lit, psy, biz; 60 words en + 60 pl; biographies 45–46 (Albert Einstein, Alexander Fleming).
 - 2026-12-13 – new domain Linguistics (ling, 30 words); +18 to spo, +6 each to archi, his; 60 words en + 60 pl; biographies 47–48 (Srinivasa Ramanujan, Frida Kahlo).
+- 2026-12-14 – new domain Sociology (soc, 30 words); +18 to ling, +6 each to mat, arc; 60 words en + 60 pl; biographies 49–50 (Alan Turing, Wangari Maathai) – all 50 biographies done, weekly cadence from now on (next session 2026-12-21).

@@ -1,4 +1,4 @@
-/* PaKuWord – English daily pack 2026-11-27: new domain Astronomy (30) + 30 entries in existing domains (his, mat, arc, cook, art) */
+/* MaZuZoWord – English daily pack 2026-11-27: new domain Astronomy (30) + 30 entries in existing domains (his, mat, arc, cook, art) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.en = (window.PW_CONTENT.en || []).concat([
 /* ---------- ASTRONOMY ---------- */

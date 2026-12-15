@@ -1,4 +1,4 @@
-/* PaKuWord – polska paczka dzienna 2026-11-30: nowa dziedzina Chemia (30) + 30 haseł w istniejących dziedzinach (bio, cook, art, ast, phy) */
+/* MaZuZoWord – polska paczka dzienna 2026-11-30: nowa dziedzina Chemia (30) + 30 haseł w istniejących dziedzinach (bio, cook, art, ast, phy) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.pl = (window.PW_CONTENT.pl || []).concat([
 /* ---------- CHEMIA ---------- */

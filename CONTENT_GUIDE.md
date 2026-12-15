@@ -1,6 +1,6 @@
-# PaKuWord – content guide (read before every content session)
+# MaZuZoWord – content guide (read before every content session)
 
-PaKuWord shows one word or phrase a day, explained properly. Users include children (Junior mode), teens, adults, neurodivergent people (ADHD, autism, PTSD) and blind or low-vision people who **listen** to every text through the phone's speech engine. Quality and accuracy matter more than quantity.
+MaZuZoWord shows one word or phrase a day, explained properly. Users include children (Junior mode), teens, adults, neurodivergent people (ADHD, autism, PTSD) and blind or low-vision people who **listen** to every text through the phone's speech engine. Quality and accuracy matter more than quantity.
 
 ## Files (all flat, no subfolders)
 - `categories.js` – knowledge domains: `id: {icon|svg, n:{en,pl,de,es,fr,zh,uk,lv}}`. Every new domain needs names in **all 8 languages**. `icon` must be a built-in name (see `_validate.js` ICONS) or give `svg:` with inner SVG for a 24×24 viewBox in line style (stroke only, no fill).

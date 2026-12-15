@@ -1,4 +1,4 @@
-# PaKuWord – work plan
+# MaZuZoWord – work plan
 
 ## Branches
 - `main` – what users get (GitHub Pages). Changed **once a month** by the release.

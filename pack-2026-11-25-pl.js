@@ -1,4 +1,4 @@
-/* PaKuWord – polska paczka dzienna 2026-11-25: nowa dziedzina Kuchnia i gotowanie (30) + 30 haseł w istniejących dziedzinach */
+/* MaZuZoWord – polska paczka dzienna 2026-11-25: nowa dziedzina Kuchnia i gotowanie (30) + 30 haseł w istniejących dziedzinach */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.pl = (window.PW_CONTENT.pl || []).concat([
 /* ---------- KUCHNIA I GOTOWANIE ---------- */

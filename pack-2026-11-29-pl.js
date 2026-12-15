@@ -1,4 +1,4 @@
-/* PaKuWord – polska paczka dzienna 2026-11-29: nowa dziedzina Biologia (30) + 30 haseł w istniejących dziedzinach (phy, biz, his, mat, arc) */
+/* MaZuZoWord – polska paczka dzienna 2026-11-29: nowa dziedzina Biologia (30) + 30 haseł w istniejących dziedzinach (phy, biz, his, mat, arc) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.pl = (window.PW_CONTENT.pl || []).concat([
 /* ---------- BIOLOGIA ---------- */

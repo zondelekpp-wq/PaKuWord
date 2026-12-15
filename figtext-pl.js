@@ -1,4 +1,4 @@
-/* PaKuWord – karty postaci (polski), partia 1: postacie 1–16 */
+/* MaZuZoWord – karty postaci (polski), partia 1: postacie 1–16 */
 window.PW_FIG_TEXT = window.PW_FIG_TEXT || {};
 window.PW_FIG_TEXT.pl = {
  confucius:{n:"Konfucjusz",f:"Filozofia · Chiny",

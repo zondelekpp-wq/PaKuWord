@@ -1,4 +1,4 @@
-/* PaKuWord – English daily pack 2026-12-01: new domain Music (30) + 30 entries in existing domains (chem 12, bio, med, law) */
+/* MaZuZoWord – English daily pack 2026-12-01: new domain Music (30) + 30 entries in existing domains (chem 12, bio, med, law) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.en = (window.PW_CONTENT.en || []).concat([
 /* ---------- MUSIC ---------- */

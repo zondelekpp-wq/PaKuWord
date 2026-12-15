@@ -1,4 +1,4 @@
-/* PaKuWord – 50 great people, in chronological order (by year of birth).
+/* MaZuZoWord – 50 great people, in chronological order (by year of birth).
    b/d = birth/death year (negative = BC), a = approximate dates, g = m/f,
    icon = symbol icon, fx = celebration particles, gl = custom particle glyphs. */
 window.PW_FIG = [

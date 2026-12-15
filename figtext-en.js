@@ -1,4 +1,4 @@
-/* PaKuWord – figure cards (English), batch 1: figures 1–16 */
+/* MaZuZoWord – figure cards (English), batch 1: figures 1–16 */
 window.PW_FIG_TEXT = window.PW_FIG_TEXT || {};
 window.PW_FIG_TEXT.en = {
  confucius:{f:"Philosophy · China",

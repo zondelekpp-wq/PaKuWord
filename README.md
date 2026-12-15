@@ -1,6 +1,6 @@
-# PaKuWord
+# MaZuZoWord
 
-One word a day, explained properly. Free, offline, part of the PaKu family.
+One word a day, explained properly. Free, offline, part of the MaZuZo family.
 Live app: https://zondelekpp-wq.github.io/PaKuWord/
 
 ## ⬇️ Download / Pobierz

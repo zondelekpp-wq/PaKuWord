@@ -1,4 +1,4 @@
-/* PaKuWord – English daily pack 2026-11-26: new domain Art (30) + 30 entries in existing domains */
+/* MaZuZoWord – English daily pack 2026-11-26: new domain Art (30) + 30 entries in existing domains */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.en = (window.PW_CONTENT.en || []).concat([
 /* ---------- ART ---------- */

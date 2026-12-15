@@ -1,4 +1,4 @@
-/* PaKuWord – app logic. © 2026 Piotr Żondełek. All rights reserved. */
+/* MaZuZoWord – app logic. © 2026 Piotr Żondełek. All rights reserved. */
 'use strict';
 (function(){
 const LANGS=['en','pl','de','es','fr','zh','uk','lv'];
@@ -8,7 +8,7 @@ const BADGES=[10,50,100,250,500,1000];
 const KEY='pakuword.state.v1';
 const APP_URL='https://zondelekpp-wq.github.io/PaKuWord/';
 const COFFEE='https://buymeacoffee.com/Hieronim';
-const FAM=window.PaKuFamily||null;           // shared PaKu family file; PaKuWord works fully without it
+const FAM=window.PaKuFamily||null;           // shared MaZuZo family file; MaZuZoWord works fully without it
 const SELF='word';
 const ACCENTS=['#5B4BC4','#138A8A','#D9534F','#C98A12','#3C8D40','#2F6FD6'];
 const CATS=()=>window.PW_CATS||{};
@@ -42,7 +42,7 @@ const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator
 const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
 const wordsN=()=>Object.keys(S.learned).length;
 
-/* ---------- icons (one line style, drawn for PaKuWord) ---------- */
+/* ---------- icons (one line style, drawn for MaZuZoWord) ---------- */
 const IC={
  scroll:'<path d="M6 4h11a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7"/><path d="M6 4a2 2 0 0 0-2 2v1h4V6a2 2 0 0 0-2-2zM7 20a2 2 0 0 1-2-2V7"/><path d="M10 9h6M10 13h6"/>',
  staff:'<path d="M12 3v18"/><path d="M9 7c0-1.6 6-1.6 6 0s-6 2-6 4 6 1.4 6 3.2-6 1.8-6 3.8"/><circle cx="12" cy="3.5" r="1"/>',
@@ -90,7 +90,7 @@ const IC={
 };
 const svg=(n,c)=>`<svg class="ic ${c||''}" viewBox="0 0 24 24" aria-hidden="true">${IC[n]||IC.star}</svg>`;
 
-/* ---------- mascot: a cheerful brain-unicorn, cousin of Honicorn (original PaKu character) ---------- */
+/* ---------- mascot: a cheerful brain-unicorn, cousin of Honicorn (original MaZuZo character) ---------- */
 function uniSvg(state){return `<svg class="owl uni owl-${state}" viewBox="0 0 100 112" aria-hidden="true">
  <g class="owl-b">
   <ellipse class="uni-arm" cx="16" cy="80" rx="7" ry="10" transform="rotate(28 16 80)"/>
@@ -152,7 +152,7 @@ function owlState(){
   return 'hi';
 }
 
-/* ---------- PaKu family: other apps are optional, shortcuts only for apps used on this device ---------- */
+/* ---------- MaZuZo family: other apps are optional, shortcuts only for apps used on this device ---------- */
 const famApps=()=>FAM?FAM.all().filter(a=>a.id!==SELF):[];
 const famOn=a=>(S.fam&&a.id in S.fam)?!!S.fam[a.id]:FAM.used(a.id);
 function famShortcuts(){
@@ -322,7 +322,7 @@ function render(){
   applyLook();ensureToday();
   const v={today:vToday,journey:vJourney,gallery:vGallery,review:vReview,library:vLibrary}[view]();
   $('#app').innerHTML=`
-  <header class="top"><div class="brand"><span class="logo">W</span><div><b>PaKuWord</b><small>${esc(t('tagline'))}</small></div></div>
+  <header class="top"><div class="brand"><span class="logo">W</span><div><b>MaZuZoWord</b><small>${esc(t('tagline'))}</small></div></div>
    <div class="top-act"><button class="ibtn" data-act="ov" data-v="settings" aria-label="${esc(t('settings'))}">${svg('cog')}</button>
    <button class="ibtn" data-act="ov" data-v="menu" aria-label="${esc(t('menu'))}">${svg('menu')}</button></div></header>
   ${installBar()}
@@ -332,9 +332,9 @@ function render(){
   after();
 }
 function installBar(){
-  return ''; // the shared PaKu family install.js shows the install bar (and the way back to the PaKu launcher)
+  return ''; // the shared MaZuZo family install.js shows the install bar (and the way back to the MaZuZo launcher)
   if(standalone()) return '';
-  if(deferredPrompt) return `<div class="install"><span>📲 PaKuWord</span><button class="btn small" data-act="install">${esc(t('install'))}</button></div>`;
+  if(deferredPrompt) return `<div class="install"><span>📲 MaZuZoWord</span><button class="btn small" data-act="install">${esc(t('install'))}</button></div>`;
   if(isIOS) return `<div class="install"><span>📲 ${esc(t('installIos'))}</span></div>`;
   return '';
 }

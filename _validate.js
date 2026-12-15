@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* PaKuWord content validator. Run: node _validate.js   (exit code 1 on errors) */
+/* MaZuZoWord content validator. Run: node _validate.js   (exit code 1 on errors) */
 const fs=require('fs'),path=require('path'),vm=require('vm');
 const dir=__dirname, LANGS=['en','pl','de','es','fr','zh','uk','lv'];
 const ICONS=['scroll','staff','geometry','planet','star','numbers','quill','herb','globe','press','brush','telescope','apple','flask','note','fossil','bird','gear','lamp','pea','microscope','pot','brain','bolt','blocks','pyramid','atom','sigma','tree','you','scale','chat','chart','card','road','grid','loop','book'];

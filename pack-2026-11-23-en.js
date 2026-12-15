@@ -1,4 +1,4 @@
-/* PaKuWord – English daily pack 2026-11-23: new domain Mathematics (30) + 30 words for existing domains */
+/* MaZuZoWord – English daily pack 2026-11-23: new domain Mathematics (30) + 30 words for existing domains */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.en = (window.PW_CONTENT.en || []).concat([
 /* ---------- MATHEMATICS ---------- */

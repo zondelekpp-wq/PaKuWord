@@ -1,4 +1,4 @@
-/* PaKuWord – polska paczka dzienna 2026-11-22: nowa dziedzina Historia (30) + 30 haseł w istniejących dziedzinach */
+/* MaZuZoWord – polska paczka dzienna 2026-11-22: nowa dziedzina Historia (30) + 30 haseł w istniejących dziedzinach */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.pl = (window.PW_CONTENT.pl || []).concat([
 /* ---------- HISTORIA ---------- */

@@ -1,4 +1,4 @@
-/* PaKuWord – English word pack, batch 1.
+/* MaZuZoWord – English word pack, batch 1.
    t term · s short · l long · x example · f fact · js/jl/jx junior versions
    j:false = hidden in Junior mode · only:1 = specific to this language · c = legal system */
 window.PW_CONTENT = window.PW_CONTENT || {};

@@ -1,6 +1,6 @@
 {
-  "name": "PaKuWord",
-  "short_name": "PaKuWord",
+  "name": "MaZuZoWord",
+  "short_name": "MaZuZoWord",
   "description": "One word a day, explained properly.",
   "start_url": "./",
   "scope": "./",

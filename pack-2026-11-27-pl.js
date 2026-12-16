@@ -1,4 +1,4 @@
-/* PaKuWord – polska paczka dzienna 2026-11-27: nowa dziedzina Astronomia (30) + 30 haseł w istniejących dziedzinach (his, mat, arc, cook, art) */
+/* MaZuZoWord – polska paczka dzienna 2026-11-27: nowa dziedzina Astronomia (30) + 30 haseł w istniejących dziedzinach (his, mat, arc, cook, art) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.pl = (window.PW_CONTENT.pl || []).concat([
 /* ---------- ASTRONOMIA ---------- */

@@ -1,4 +1,4 @@
-/* PaKuWord – polska paczka haseł, partia 1.
+/* MaZuZoWord – polska paczka haseł, partia 1.
    t hasło · s krótko · l obszernie · x przykład · f ciekawostka · js/jl/jx wersje Junior
    j:false = ukryte w trybie Junior · only:1 = specyficzne dla języka · c = system prawny */
 window.PW_CONTENT = window.PW_CONTENT || {};

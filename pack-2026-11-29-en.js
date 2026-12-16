@@ -1,4 +1,4 @@
-/* PaKuWord – English daily pack 2026-11-29: new domain Biology (30) + 30 entries in existing domains (phy, biz, his, mat, arc) */
+/* MaZuZoWord – English daily pack 2026-11-29: new domain Biology (30) + 30 entries in existing domains (phy, biz, his, mat, arc) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.en = (window.PW_CONTENT.en || []).concat([
 /* ---------- BIOLOGY ---------- */

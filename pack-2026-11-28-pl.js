@@ -1,4 +1,4 @@
-/* PaKuWord – polska paczka dzienna 2026-11-28: nowa dziedzina Fizyka (30) + 30 haseł w istniejących dziedzinach (ast, med, law, gen, psy) */
+/* MaZuZoWord – polska paczka dzienna 2026-11-28: nowa dziedzina Fizyka (30) + 30 haseł w istniejących dziedzinach (ast, med, law, gen, psy) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.pl = (window.PW_CONTENT.pl || []).concat([
 /* ---------- FIZYKA ---------- */

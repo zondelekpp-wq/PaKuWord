@@ -1,4 +1,4 @@
-/* PaKuWord – English daily pack 2026-11-30: new domain Chemistry (30) + 30 entries in existing domains (bio, cook, art, ast, phy) */
+/* MaZuZoWord – English daily pack 2026-11-30: new domain Chemistry (30) + 30 entries in existing domains (bio, cook, art, ast, phy) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.en = (window.PW_CONTENT.en || []).concat([
 /* ---------- CHEMISTRY ---------- */

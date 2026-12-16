@@ -1,4 +1,4 @@
-/* PaKuWord – English daily pack 2026-11-28: new domain Physics (30) + 30 entries in existing domains (ast, med, law, gen, psy) */
+/* MaZuZoWord – English daily pack 2026-11-28: new domain Physics (30) + 30 entries in existing domains (ast, med, law, gen, psy) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.en = (window.PW_CONTENT.en || []).concat([
 /* ---------- PHYSICS ---------- */

@@ -1,4 +1,4 @@
-/* PaKuWord – categories (knowledge domains). New domains are added here.
+/* MaZuZoWord – categories (knowledge domains). New domains are added here.
    icon = built-in icon name, or svg = raw inner SVG (24×24, stroke style). n = name in all 8 languages. */
 window.PW_CATS = {
  med:{icon:"staff",n:{en:"Medicine",pl:"Medycyna",de:"Medizin",es:"Medicina",fr:"Médecine",zh:"医学",uk:"Медицина",lv:"Medicīna"}},

@@ -1,4 +1,4 @@
-/* PaKuWord – polska paczka dzienna 2026-12-01: nowa dziedzina Muzyka (30) + 30 haseł w istniejących dziedzinach (chem 12, bio, med, law) */
+/* MaZuZoWord – polska paczka dzienna 2026-12-01: nowa dziedzina Muzyka (30) + 30 haseł w istniejących dziedzinach (chem 12, bio, med, law) */
 window.PW_CONTENT = window.PW_CONTENT || {};
 window.PW_CONTENT.pl = (window.PW_CONTENT.pl || []).concat([
 /* ---------- MUZYKA ---------- */

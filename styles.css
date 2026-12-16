@@ -1,4 +1,4 @@
-/* PaKuWord – styles */
+/* MaZuZoWord – styles */
 :root{--acc:#5B4BC4;--gold:#D9A43A;--red:#D7263D;--r:18px;
  --bg:#EEE8FB;--fg:#1F2440;--muted:#615F80;--card:#FFFFFF;--line:#DCD3F3;--soft:#E5DDF8;--shadow:0 6px 22px rgba(31,36,64,.10)}
 .theme-dark{--bg:#14152A;--fg:#ECEAF6;--muted:#A7A8C4;--card:#1F2140;--line:#2F3260;--soft:#262850;--shadow:0 6px 22px rgba(0,0,0,.35)}
@@ -293,7 +293,7 @@ input[type=color]{width:40px;height:40px;border:0;background:none;padding:0}
 .figsheet .listen{margin-top:4px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 
-/* PaKu family */
+/* MaZuZo family */
 .famrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:4px 0 10px}
 .famchip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:20px;background:var(--card);box-shadow:var(--shadow);color:inherit;text-decoration:none;font-size:.85rem;font-weight:600}
 .famchip img{border-radius:6px}
@@ -411,5 +411,5 @@ input[type=color]{width:40px;height:40px;border:0;background:none;padding:0}
 .jt-ic{font-size:2.2rem;line-height:1}
 .jt-t{flex:1;display:flex;flex-direction:column;gap:3px}.jt-t b{font-size:1.15rem}.jt-t small{color:#55597a;font-size:.84rem}
 .switch.big{width:62px;height:36px;flex:none}.switch.big i::after{width:30px;height:30px}.switch.big input:checked+i::after{left:29px}
-/* shared PaKu install / back-to-launcher bar next to the tablet side navigation */
+/* shared MaZuZo install / back-to-launcher bar next to the tablet side navigation */
 @media (min-width:1000px){#pakuInstall,#pakuBack{margin-left:104px}}
